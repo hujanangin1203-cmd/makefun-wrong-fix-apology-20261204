@@ -1,0 +1,1 @@
+I'm sorry — I was 100% certain the bug was the login button, so I rebuilt it beautifully, and the real bug watched me do it from the payments page.
